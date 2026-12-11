@@ -41,8 +41,7 @@ export function resolveSiteOrigin(explicitOrigin?: string): string {
     return explicitOrigin.replace(/\/+$/, '');
   }
   if (typeof window !== 'undefined') {
-    const envUrl = (import.meta as unknown as {env?: Record<string, string | undefined>}).env
-      ?.VITE_SITE_URL;
+    const envUrl = import.meta.env?.VITE_SITE_URL;
     if (envUrl && envUrl.startsWith('http')) {
       return envUrl.replace(/\/+$/, '');
     }
