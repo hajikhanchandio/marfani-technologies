@@ -1,0 +1,6 @@
+{
+  "name": "Marfani Technologies",
+  "description": "Marfani Technologies builds intelligent digital experiences, modern software, and AI-powered solutions for a connected world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

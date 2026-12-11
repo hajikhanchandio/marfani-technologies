@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mv2-left" x1="6" y1="8" x2="28" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A9FF" />
+      <stop offset="52%" stop-color="#7857FF" />
+      <stop offset="100%" stop-color="#315BFF" />
+    </linearGradient>
+    <linearGradient id="mv2-right" x1="36" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8FF45" />
+      <stop offset="60%" stop-color="#7857FF" />
+      <stop offset="100%" stop-color="#315BFF" />
+    </linearGradient>
+    <linearGradient id="mv2-core" x1="20" y1="10" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F2E9" />
+      <stop offset="100%" stop-color="#B9A9FF" />
+    </linearGradient>
+  </defs>
+  <!-- Distinctive folded ribbon M silhouette, recognizable at 16x16 with zero outer square box -->
+  <path d="M6 54L14 10L27 10L19 54H6Z" fill="url(#mv2-left)" />
+  <path d="M14 10L32 34L44 10H54L36 48H28L14 23V10Z" fill="url(#mv2-core)" />
+  <path d="M44 10L58 54H45L37 24L44 10Z" fill="url(#mv2-right)" />
+</svg>
